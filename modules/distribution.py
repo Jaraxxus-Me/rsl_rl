@@ -233,7 +233,7 @@ class GSDENoiseDistribution(GaussianDistribution):
     ``noise_std_type="gsde"``.
     """
 
-    def __init__(self, output_dim: int, init_std: float = 1.0, epsilon: float = 1e-6) -> None:
+    def __init__(self, output_dim: int, init_std: float = 1.0, std_type: str = "gsde", epsilon: float = 1e-6) -> None:
         Distribution.__init__(self, output_dim)
         self.init_std = init_std
         self.epsilon = epsilon
